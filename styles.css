@@ -72,8 +72,10 @@ h1 em { color: var(--signal); font-weight: 400; }
 .primary, .secondary { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid var(--ink); font-family: "DM Mono", monospace; font-size: 12px; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
 .primary { color: var(--white); background: var(--ink); }
 .primary:hover { background: var(--signal-dark); border-color: var(--signal-dark); }
+.primary.pending { cursor: default; background: var(--muted); border-color: var(--muted); }
 .secondary:hover { background: var(--paper-deep); }
 .primary.small { min-height: 42px; margin-top: 12px; }
+.release-note { margin-top: 14px; color: var(--muted); font-family: "DM Mono", monospace; font-size: 12px; }
 .version-mark { position: absolute; right: 0; top: 108px; writing-mode: vertical-rl; color: var(--muted); }
 
 .principles { display: grid; grid-template-columns: repeat(3, 1fr); }
