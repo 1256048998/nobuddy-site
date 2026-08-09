@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NoBuddy 隐私政策 / NoBuddy Privacy Policy">
+  <title>Privacy Policy · NoBuddy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="nobuddy.png" alt="" width="38" height="38"><span>NoBuddy</span></a>
+    <nav aria-label="Primary navigation"><a href="index.html">产品</a><a class="active" href="privacy.html">隐私</a><a href="support.html">支持</a></nav>
+  </header>
+
+  <main class="document">
+    <header class="document-heading">
+      <span class="eyebrow">EFFECTIVE 8 AUGUST 2026</span>
+      <h1>隐私政策<br><em>Privacy Policy</em></h1>
+      <p>NoBuddy 是本地优先的 Windows 桌面应用。本政策说明应用保存哪些数据、何时将数据发送到外部服务，以及你可以如何删除这些数据。</p>
+    </header>
+
+    <section>
+      <h2>1. 本机保存的数据</h2>
+      <p>NoBuddy 会在当前 Windows 用户的应用数据目录保存会话事件、用户偏好、项目引用、可选插件状态、浏览器历史与配置文件状态，以及诊断日志。选中的工作区仍保存在原位置。Provider 凭据使用 Electron <code>safeStorage</code> 保护，不写入会话事件文件。</p>
+    </section>
+    <section>
+      <h2>2. 发送到外部服务的数据</h2>
+      <p>当你发起智能体请求，或你启用的计划任务按保存配置运行时，所选 AI Provider 会收到完成该请求所需的提示词、对话、项目文件、图片和工具结果。该 Provider 的条款、隐私政策与数据保留规则适用。</p>
+      <p>内置浏览器直接连接你或智能体打开的网站；这些网站会收到普通网络请求数据，并可能在 NoBuddy 的独立浏览器配置文件中保存 Cookie。你启用的插件和 MCP 服务只接收其操作所需的数据与凭据，并受各自政策约束。</p>
+    </section>
+    <section>
+      <h2>3. 诊断与敏感信息</h2>
+      <p>诊断导出只在你主动请求时创建。NoBuddy 会递归遮盖授权信息、API Key、Token、Secret、Cookie 与密码字段，并排除隐藏的模型推理内容。可见消息、差异和工具结果仍可能包含项目内容，分享前应由你检查。</p>
+    </section>
+    <section>
+      <h2>4. 删除与保留</h2>
+      <p>你可以删除本地对话、从 NoBuddy 移除项目而不删除底层项目文件，并由 Windows 用户删除浏览器数据、插件数据、诊断文件或整个 NoBuddy 应用数据目录。卸载应用可能保留用户配置，避免静默销毁工作；需要完全重置时，请手动删除该目录。</p>
+    </section>
+    <section>
+      <h2>5. 联系与变更</h2>
+      <p>隐私或数据删除问题请通过 <a href="support.html">支持页面</a> 联系。政策发生实质变化时，本页面会更新生效日期。</p>
+    </section>
+
+    <aside class="english-summary">
+      <h2>English summary</h2>
+      <p>NoBuddy stores sessions, preferences, project references, optional plugin state, browser profile state and diagnostics in the current Windows user's application-data area. When you initiate an agent request or enable a schedule, the selected AI provider receives the prompt and context required for that request under its own terms. Sites opened in the built-in browser and enabled plugins may receive data needed for their operation. You can delete NoBuddy's local application data at any time. Diagnostic exports are user-initiated and redact common credential fields, but should still be reviewed before sharing.</p>
+    </aside>
+  </main>
+
+  <footer><span>© 2026 NoBuddy</span><a href="index.html">Product</a><a href="support.html">Support</a></footer>
+</body>
+</html>
